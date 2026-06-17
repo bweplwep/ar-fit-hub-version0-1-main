@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>AR Model Viewer with Surface Detection</title>
+ 
+	<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+	<style>
+		/* Стили для model-viewer */
+		model-viewer {
+			width: 100%;
+			height: 100vh;
+			background-color: transparent; /* Прозрачный фон */
+		}
+
+		/* Стили для кнопки AR */
+		.ar-button {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			padding: 10px 20px;
+			background-color: #007bff;
+			color: white;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+
+		/* Стили для кнопки "Назад" */
+		.back-button {
+			position: absolute;
+			top: 20px;
+			left: 20px;
+			padding: 10px 20px;
+			background-color: #ff4444;
+			color: white;
+			border–
+
+: none;
+			border-radius: 5px;
+			cursor: pointer;
+			z-index: 1000; /* Чтобы кнопка была поверх AR */
+		}
+	</style>
+</head>
+<body>
+
+	<model-viewer 
+		id="modelViewer"
+		src="prised2.glb" 
+		ios-src="path/to/your-model.usdz" 
+		ar 
+		ar-modes="webxr scene-viewer quick-look" 
+		camera-controls 
+		auto-rotate 
+		shadow-intensity="1"
+		xr-environment 
+		ar-placement="floor" 
+		ar-scale="auto" 
+		animation-name="" 
+		autoplay="">
+	</model-viewer>
+
+	<button id="arButton" class="ar-button">
+		Включить AR
+	</button>
+
+	<!-- Кнопка "Назад" на основной странице -->
+	<button id="backButton" class="back-button">
+		Назад
+	</button>
+
+	<!-- Кнопка "Назад" для AR-режима, изначально скрыта -->
+	<button id="backButtonAR" class="back-button" style="display: none;">
+		Назад
+	</button>
+
+	<script>
+		// Получаем элементы
+		const modelViewer = document.getElementById('modelViewer');
+		const arButton = document.getElementById('arButton');
+		const backButton = document.getElementById('backButton');
+		const backButtonAR = document.getElementById('backButtonAR');
+
+		// Функция возврата на предыдущую страницу
+		function goBack() {
+			window.history.back();
+		}
+
+		// Обработчики для кнопок "Назад"
+		backButton.addEventListener('click', goBack);
+		backButtonAR.addEventListener('click', () => {
+			modelViewer.dismissAR(); // Выход из AR-режима
+			window.history.back();   // Возврат на предыдущую страницу
+		});
+
+		// Проверяем поддержку AR
+		if (modelViewer.canActivateAR) {
+			console.log('AR поддерживается на этом устройстве.');
+		} else {
+			console.warn('AR не поддерживается на этом устройстве.');
+		}
+
+		// Активация AR при нажатии на кнопку
+		arButton.addEventListener('click', () => {
+			if (modelViewer.canActivateAR) {
+				activateARWithDelay();
+			} else {
+				alert('AR не поддерживается на этом устройстве.');
+			}
+		});
+
+		// Функция для активации AR с задержкой
+		function activateARWithDelay() {
+			modelViewer.activateAR().then(() => {
+				// Показываем кнопку "Назад" в AR-режиме
+				backButton.style.display = 'none';
+				backButtonAR.style.display = 'block';
+			}).catch((error) => {
+				console.error('Ошибка при активации AR:', error);
+			});
+
+			// Задержка перед повторным размещением модели
+			setTimeout(() => {
+				try {
+					modelViewer.jumpToPosition(); // Перемещает модель на новую поверхность
+					console.log('Модель перемещена на новую поверхность.');
+				} catch (error) {
+					console.error('Ошибка при перемещении модели:', error);
+				}
+			}, 2000); // Задержка 2 секунды
+		}
+
+		// Скрываем кнопку AR "Назад" при выходе из AR
+		modelViewer.addEventListener('ar-status', (event) => {
+			if (event.detail.status === 'not-presenting') {
+				backButtonAR.style.display = 'none';
+				backButton.style.display = 'block';
+			}
+		});
+
+		// Автоматическая активация AR при загрузке страницы (опционально)
+		window.addEventListener('load', () => {
+			if (modelViewer.canActivateAR) {
+				activateARWithDelay();
+			}
+		});
+	</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'92c75018aee7676f',t:'MTc0NDAwNTcxMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn	</script></body>
+</html>

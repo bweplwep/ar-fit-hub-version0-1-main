@@ -1,0 +1,602 @@
+// Dictionary for translations
+export const translations: Record<string, Record<string, string>> = {
+  en: {
+    // Auth
+    "welcome": "Welcome to MarZank",
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "continue": "Continue",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "invalidCredentials": "Invalid email or password",
+    "goBack": "Go Back",
+    
+    // Gender
+    "gender": "Select Your Gender",
+    "genderHelp": "This helps us personalize your fitness and nutrition plans",
+    "male": "Male",
+    "female": "Female",
+    
+    // Profile
+    "completeProfile": "Complete Your Profile",
+    "completeProfileDesc": "Let's gather some basic information about you",
+    "yourName": "Your Name",
+    "enterName": "Enter your name",
+    "age": "Age",
+    "years": "years",
+    "weight": "Weight",
+    "kg": "kg",
+    "height": "Height",
+    "cm": "cm",
+    "complete": "Complete",
+    
+    // Dashboard
+    "loading": "Loading...",
+    "goodMorning": "Good Morning",
+    "goodAfternoon": "Good Afternoon",
+    "goodEvening": "Good Evening",
+    "yourFitnessProfile": "Your fitness profile",
+    "todaysGoal": "Today's Goal",
+    "weeklyActivity": "Weekly Activity",
+    "caloriesBurn": "Calories burned this week",
+    "calories": "calories",
+    "tasksForToday": "Today's Tasks",
+    "completeExercises": "Complete these exercises for your daily goal",
+    "taskCompleted": "Task Completed!",
+    "youCompleted": "You have completed",
+    "moreDetails": "More Details",
+    
+    // Nutrition
+    "nutritionProfile": "Nutrition Profile",
+    "calculateCalories": "Calculate Your Daily Calories",
+    "caloriesDesc": "Find out how many calories you should consume daily",
+    "activityLevel": "Activity Level",
+    "sedentary": "Sedentary",
+    "light": "Light",
+    "moderate": "Moderate",
+    "active": "Active",
+    "veryActive": "Very Active",
+    "goal": "Goal",
+    "maintenance": "Maintain Weight",
+    "mildLoss": "Mild Weight Loss",
+    "weightLoss": "Weight Loss",
+    "extremeLoss": "Extreme Weight Loss",
+    "mildGain": "Mild Weight Gain",
+    "weightGain": "Weight Gain",
+    "extremeGain": "Extreme Weight Gain",
+    "calculate": "Calculate",
+    "dailyCalories": "Your Recommended Daily Calories",
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "caloriesPerDay": "calories/day",
+    "disclaimer": "This is an estimate based on the information provided",
+    
+    // Exercise
+    "exercises": "Exercises",
+    "chooseCategory": "Choose a category to explore exercises",
+    "strengthTraining": "Strength",
+    "strengthDesc": "Build muscle with these strength training exercises",
+    "cardioTraining": "Cardio",
+    "cardioDesc": "Improve your cardiovascular health with these exercises",
+    "warmupStretching": "Stretching",
+    "flexibilityDesc": "Improve your flexibility and prevent injuries",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    
+    // Exercise List
+    "pushUps": "Push-ups",
+    "pushUpsDesc": "Great for chest, shoulders, and triceps",
+    "pushUpsDuration": "3 sets of 10-15 reps",
+    "squats": "Squats",
+    "squatsDesc": "Works your quadriceps, hamstrings, and glutes",
+    "squatsDuration": "3 sets of 12-15 reps",
+    "lunges": "Lunges",
+    "lungesDesc": "Targets the legs, glutes, and core",
+    "lungesDuration": "3 sets of 10 reps each leg",
+    "running": "Running",
+    "runningDesc": "Great for cardiovascular health and endurance",
+    "runningDuration": "20-30 minutes",
+    "jumpingJacks": "Jumping Jacks",
+    "jumpingJacksDesc": "Full body workout to get your heart rate up",
+    "jumpingJacksDuration": "3 sets of 30 seconds",
+    "burpees": "Burpees",
+    "burpeesDesc": "Intense full body exercise that builds strength and endurance",
+    "burpeesDuration": "3 sets of 10 reps",
+    "hamstringStretch": "Hamstring Stretch",
+    "hamstringStretchDesc": "Improves flexibility in the back of your legs",
+    "hamstringStretchDuration": "Hold for 30 seconds each leg",
+    "shoulderStretch": "Shoulder Stretch",
+    "shoulderStretchDesc": "Relieves tension in the shoulders and improves mobility",
+    "shoulderStretchDuration": "Hold for 30 seconds each side",
+    "hipFlexorStretch": "Hip Flexor Stretch",
+    "hipFlexorStretchDesc": "Helps alleviate lower back pain and improves hip mobility",
+    "hipFlexorStretchDuration": "Hold for 30 seconds each side",
+    
+    // Task Categories
+    "strength": "Strength",
+    "cardio": "Cardio",
+    "flexibility": "Flexibility",
+    
+    // BMI Categories
+    "underweight": "Underweight",
+    "normal": "Normal",
+    "overweight": "Overweight",
+    "obese": "Obese",
+    
+    // Diet Survey
+    "dietRestrictionsSurvey": "Dietary Restrictions",
+    "dietRestrictionsSurveyDesc": "Select any dietary restrictions you have",
+    "lactoseIntolerant": "Lactose Intolerant",
+    "glutenFree": "Gluten Free",
+    "vegetarian": "Vegetarian",
+    "vegan": "Vegan",
+    "nutsAllergy": "Nuts Allergy",
+    "seafoodAllergy": "Seafood Allergy",
+    "citrusAllergy": "Citrus Fruits Allergy",
+    "eggsAllergy": "Eggs Allergy",
+    "soyAllergy": "Soy Allergy",
+    "noDietRestrictions": "No Dietary Restrictions",
+    
+    // Body Problems Survey
+    "bodyProblemsSurvey": "Body Problem Areas",
+    "bodyProblemsSurveyDesc": "Select areas where you experience discomfort or want to improve",
+    "backPain": "Back Pain",
+    "neck": "Neck",
+    "shoulders": "Shoulders",
+    "arms": "Arms",
+    "legs": "Legs",
+    "knees": "Knees",
+    "feet": "Feet",
+    "chest": "Chest",
+    "abdomen": "Abdomen",
+    "noProblems": "No Problem Areas",
+    
+    // Subscription
+    "subscriptions": "Subscriptions",
+    "subscriptionsDesc": "Choose a subscription to get personalized workouts and meal plans",
+    "workoutPlan": "Workout Plan",
+    "personalWorkout": "Personalized exercises",
+    "nutritionPlan": "Nutrition Plan",
+    "personalNutrition": "Personalized meals",
+    "comboPlan": "Combo Plan",
+    "bestValue": "Best value",
+    "month": "month",
+    "months": "months",
+    "monthly": "1 month",
+    "sixMonths": "6 months",
+    "yearly": "12 months",
+    "active": "Active",
+    "save": "Save",
+    "personalizedWorkouts": "Personalized workouts",
+    "problemZonesAnalysis": "Problem zones analysis",
+    "personalizedMeals": "Personalized meals",
+    "dietaryRestrictions": "Dietary restrictions consideration",
+    "fullSupport": "Full support",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed",
+    "confirmSubscription": "Confirm Subscription",
+    "confirmWorkoutSubscription": "You are about to subscribe to personalized workouts",
+    "confirmNutritionSubscription": "You are about to subscribe to personalized nutrition",
+    "confirmComboSubscription": "You are about to subscribe to combo plan",
+    "plan": "Plan",
+    "duration": "Duration",
+    "price": "Price",
+    "paymentSimulation": "This is a payment simulation for demonstration purposes",
+    "cancel": "Cancel",
+    "confirmPayment": "Confirm Payment",
+    "subscriptionActivated": "Subscription activated successfully!",
+    "profileUpdated": "Profile updated successfully!",
+    
+    // Subscription Prompt
+    "subscriptionNeeded": "Subscription Required",
+    "workoutSubscriptionDesc": "You need an active subscription to access personalized workouts",
+    "nutritionSubscriptionDesc": "You need an active subscription to access personalized meal plans",
+    "workoutSubscriptionBenefit": "Get a personalized workout plan tailored to your goals and problems",
+    "nutritionSubscriptionBenefit": "Get a personalized meal plan considering your preferences and restrictions",
+    "workoutPriceInfo": "Workout subscription starts at 499₽ per month",
+    "nutritionPriceInfo": "Nutrition subscription starts at 499₽ per month",
+    "later": "Maybe Later",
+    "subscribeNow": "Subscribe Now",
+    
+    // Navigation
+    "dashboard": "Home",
+    "training": "Exercises",
+    "nutrition": "Nutrition",
+    "profile": "Profile",
+
+    // Stats
+    "caloriesConsumed": "Calories Consumed",
+    "caloriesBurned": "Calories Burned",
+
+    // Landing Page
+    "personalizedTraining": "Personalized Training",
+    "personalizedTrainingDesc": "Custom workouts tailored to your fitness level and goals",
+    "expertGuidance": "Expert Guidance", 
+    "expertGuidanceDesc": "Professional training programs designed by fitness experts",
+    "progressTracking": "Progress Tracking",
+    "progressTrackingDesc": "Monitor your improvements and stay motivated",
+    "transformYourFitness": "Transform Your Fitness Journey",
+    "landingSubtitle": "Join thousands of users achieving their fitness goals with MarZank",
+    "whyChooseMarZank": "Why Choose MarZank?",
+    "getStarted": "Get Started",
+    "readyToStart": "Ready to Start Your Fitness Journey?",
+    "joinThousands": "Join thousands of users transforming their lives",
+    "startYourJourney": "Start Your Journey",
+    
+    // Новые ключи для лендинга
+    "aiPoweredTraining": "AI-Powered Training",
+    "aiPoweredTrainingDesc": "Smart workout plans that adapt to your progress and preferences",
+    "arTechnology": "AR Technology", 
+    "arTechnologyDesc": "Interactive augmented reality exercises for better form and engagement",
+    "communitySupport": "Community Support",
+    "communitySupportDesc": "Connect with other fitness enthusiasts and share your journey",
+    "seeResults": "See Real Results",
+    "seeResultsDesc": "Track your transformation with detailed analytics and progress photos",
+    "flexibleSchedule": "Flexible Schedule",
+    "flexibleScheduleDesc": "Work out anytime, anywhere with our mobile-first approach",
+    
+    // CTA секции
+    "startTransformation": "Start Your Transformation Today",
+    "joinNow": "Join Now",
+    "freeTrial": "7-Day Free Trial",
+    "noCreditCard": "No credit card required",
+    
+    // Отзывы (если нужно)
+    "userTestimonials": "Success Stories",
+    "testimonial1": "MarZank helped me lose 15kg and gain confidence!",
+    "testimonial2": "The personalized workouts are game-changing!",
+    "testimonial3": "Finally found an app that understands my fitness goals",
+
+    "dashboardDesc": "Your personal fitness dashboard with progress tracking, daily goals, and activity statistics",
+    "trainingDesc": "Explore various exercise categories with detailed instructions and personalized workout plans",
+    "nutritionDesc": "Track your calories, calculate daily needs, and get personalized meal recommendations",
+    "profileDesc": "Manage your personal information, settings, and subscription preferences",
+    "discoverOurFeatures": "Discover Our Features",
+    "featuresDescription": "Explore all the powerful tools and features available in MarZank application",
+
+    // Новые ключи
+    "revolutionaryFitness": "Revolutionary Fitness Platform",
+    "startJourney": "Start Your Journey",
+    "watchDemo": "Watch Demo",
+    "fitnessRevolution": "Join the fitness revolution with AI-powered training",
+    "innovativeApproach": "The most innovative approach to fitness with cutting-edge technology",
+  },
+  ru: {
+    "addMeal": "Добавить еду",
+    "calorieHistory": "История калорий",
+    "mealName": "Название блюда",
+    "calorieAmount": "Количество",
+    "trackYourCalories": "Следи за калориями",
+    "calorieCalculator": "Калькулятор калорий",
+    "nutritionDesc": "Перечень продуктов питания",
+    "monday": "Понедельник",
+    "tuesday": "Вторник",
+    "wednesday": "Среда",
+    "thursday": "Четверг",
+    "friday": "Пятница",
+    "saturday": "Суббота",
+    "sunday": "Воскресенье",
+    "total": "Итого",
+    "saveChanges": "Сохранить",
+    "personalInfo": "Персональная информация",
+    "profileSettings": "Настройки",
+    "manageAccount": "Аккаунт",
+    "statistics": "Статистика",
+    "statisticsDesc": "Доска отчета",
+    "today": "Сегодня",
+    "thisMonth": "В этом месяце",
+    "preferences": "Настройки приложения",
+    "notifications": "Уведомления",
+    "notificationsDesc": "внутри приложения",
+    "darkMode": "Темная тема",
+    "darkModeDesc": "включение другой темы",
+    "language": "Язык",
+    "languageDesc": "поменять язык",
+    "russian": "Русский",
+    "english": "Английский",
+    "logOut": "Выход",
+    "currentWeight": "Вес",
+    "currentHeight": "Рост",
+    
+    // Auth
+    "welcome": "Добро пожаловать в MarZank",
+    "login": "Вход",
+    "register": "Регистрация",
+    "email": "Эл. почта",
+    "password": "Пароль",
+    "continue": "Продолжить",
+    "dontHaveAccount": "Нет аккаунта?",
+    "alreadyHaveAccount": "Уже есть аккаунт?",
+    "invalidCredentials": "Неверный email или пароль",
+    "goBack": "Назад",
+    
+    // Gender
+    "gender": "Выберите Ваш Пол",
+    "genderHelp": "Это поможет персонализировать ваши планы тренировок и питания",
+    "male": "Мужской",
+    "female": "Женский",
+    
+    // Profile
+    "completeProfile": "Заполните Ваш Профиль",
+    "completeProfileDesc": "Соберем основную информацию о вас",
+    "yourName": "Ваше Имя",
+    "enterName": "Введите ваше имя",
+    "age": "Возраст",
+    "years": "лет",
+    "weight": "Вес",
+    "kg": "кг",
+    "height": "Рост",
+    "cm": "см",
+    "complete": "Завершить",
+    
+    // Dashboard
+    "loading": "Загрузка...",
+    "goodMorning": "Доброе утро",
+    "goodAfternoon": "Добрый день",
+    "goodEvening": "Добрый вечер",
+    "yourFitnessProfile": "Ваш фитнес-профиль",
+    "todaysGoal": "Цель на сегодня",
+    "weeklyActivity": "Недельная активность",
+    "caloriesBurn": "Сожжено калорий за неделю",
+    "calories": "калорий",
+    "tasksForToday": "Задачи на сегодня",
+    "completeExercises": "Выполните эти упражнения для достижения дневной цели",
+    "taskCompleted": "Задача выполнена!",
+    "youCompleted": "Вы выполнили",
+    "moreDetails": "Подробнее",
+    
+    // Nutrition
+    "nutritionProfile": "Профиль питания",
+    "calculateCalories": "Рассчитайте суточную норму калорий",
+    "caloriesDesc": "Узнайте, сколько калорий вам нужно потреблять ежедневно",
+    "activityLevel": "Уровень активности",
+    "sedentary": "Сидячий образ жизни",
+    "light": "Легкая активность",
+    "moderate": "Умеренная активность",
+    "active": "Активный образ жизни",
+    "veryActive": "Очень активный образ жизни",
+    "goal": "Цель",
+    "maintenance": "Поддержание веса",
+    "mildLoss": "Легкая потеря веса",
+    "weightLoss": "Потеря веса",
+    "extremeLoss": "Интенсивная потеря веса",
+    "mildGain": "Легкий набор веса",
+    "weightGain": "Набор веса",
+    "extremeGain": "Интенсивный набор веса",
+    "calculate": "Рассчитать",
+    "dailyCalories": "Рекомендуемое количество калорий",
+    "protein": "Белки",
+    "carbs": "Углеводы",
+    "fat": "Жиры",
+    "caloriesPerDay": "калорий/день",
+    "disclaimer": "Это примерная оценка на основе предоставленной информации",
+    
+    // Exercise
+    "exercises": "Упражнения",
+    "chooseCategory": "Выберите категорию для просмотра упражнений",
+    "strengthTraining": "Сила",
+    "strengthDesc": "Наращивайте мышцы с помощью этих силовых упражнений",
+    "cardioTraining": "Кардио",
+    "cardioDesc": "Улучшите здоровье сердечно-сосудистой системы с помощью этих упражнений",
+    "warmupStretching": "Растяжка",
+    "flexibilityDesc": "Улучшите гибкость и предотвратите травмы",
+    "beginner": "Начинающий",
+    "intermediate": "Средний",
+    "advanced": "Продвинутый",
+    
+    // Exercise List
+    "pushUps": "Отжимания",
+    "pushUpsDesc": "Отлично для груди, плеч и трицепсов",
+    "pushUpsDuration": "3 подхода по 10-15 повторений",
+    "squats": "Приседания",
+    "squatsDesc": "Работают квадрицепсы, подколенные сухожилия и ягодицы",
+    "squatsDuration": "3 подхода по 12-15 повторений",
+    "lunges": "Выпады",
+    "lungesDesc": "Нацелены на ноги, ягодицы и корпус",
+    "lungesDuration": "3 подхода по 10 повторений на каждую ногу",
+    "running": "Бег",
+    "runningDesc": "Отлично для сердечно-сосудистой системы и выносливости",
+    "runningDuration": "20-30 минут",
+    "jumpingJacks": "Прыжки «Звезда»",
+    "jumpingJacksDesc": "Тренировка всего тела для повышения пульса",
+    "jumpingJacksDuration": "3 подхода по 30 секунд",
+    "burpees": "Бёрпи",
+    "burpeesDesc": "Интенсивное упражнение для всего тела, развивающее силу и выносливость",
+    "burpeesDuration": "3 подхода по 10 повторений",
+    "hamstringStretch": "Растяжка подколенных сухожилий",
+    "hamstringStretchDesc": "Улучшает гибкость задней поверхности ног",
+    "hamstringStretchDuration": "Держите 30 секунд на каждую ногу",
+    "shoulderStretch": "Растяжка плеч",
+    "shoulderStretchDesc": "Снимает напряжение в плечах и улучшает подвижность",
+    "shoulderStretchDuration": "Держите 30 секунд с каждой стороны",
+    "hipFlexorStretch": "Растяжка сгибателей бедра",
+    "hipFlexorStretchDesc": "Помогает облегчить боль в пояснице и улучшает подвижность бедер",
+    "hipFlexorStretchDuration": "Держите 30 секунд с каждой стороны",
+    
+    // Task Categories
+    "strength": "Сила",
+    "cardio": "Кардио",
+    "flexibility": "Гибкость",
+    
+    // BMI Categories
+    "underweight": "Недостаток",
+    "normal": "Нормально",
+    "overweight": "Избыток",
+    "obese": "Ожирение",
+    
+    // Diet Survey
+    "dietRestrictionsSurvey": "Пищевые ограничения",
+    "dietRestrictionsSurveyDesc": "Выберите любые пищевые ограничения, которые у вас есть",
+    "lactoseIntolerant": "Непереносимость лактозы",
+    "glutenFree": "Без глютена",
+    "vegetarian": "Вегетарианство",
+    "vegan": "Веганство",
+    "nutsAllergy": "Аллергия на орехи",
+    "seafoodAllergy": "Аллергия на морепродукты",
+    "citrusAllergy": "Аллергия на цитрусовые",
+    "eggsAllergy": "Аллергия на яйца",
+    "soyAllergy": "Аллергия на сою",
+    "noDietRestrictions": "Нет пищевых ограничений",
+    
+    // Body Problems Survey
+    "bodyProblemsSurvey": "Проблемные зоны тела",
+    "bodyProblemsSurveyDesc": "Выберите области, где вы испытываете дискомфорт или хотите улучшений",
+    "backPain": "Боль в спине",
+    "neck": "Шея",
+    "shoulders": "Плечи",
+    "arms": "Руки",
+    "legs": "Ноги",
+    "knees": "Колени",
+    "feet": "Стопы",
+    "chest": "Грудь",
+    "abdomen": "Живот",
+    "noProblems": "Нет проблемных зон",
+    
+    // Subscription
+    "subscriptions": "Подписки",
+    "subscriptionsDesc": "Выберите подписку для получения индивидуальных тренировок и планов питания",
+    "workoutPlan": "План тренировок",
+    "personalWorkout": "Индивидуальные упражнения",
+    "nutritionPlan": "План питания",
+    "personalNutrition": "Индивидуальное питание",
+    "comboPlan": "Комбо",
+    "bestValue": "Лучшее предложение",
+    "month": "месяц",
+    "months": "месяцев",
+    "monthly": "1 месяц",
+    "sixMonths": "6 месяцев",
+    "yearly": "12 месяцев",
+    "active": "Активно",
+    "save": "Скидка",
+    "personalizedWorkouts": "Персонализированные тренировки",
+    "problemZonesAnalysis": "Анализ проблемных зон",
+    "personalizedMeals": "Персонализированные блюда",
+    "dietaryRestrictions": "Учет пищевых ограничений",
+    "fullSupport": "Полная поддержка",
+    "subscribe": "Подписаться",
+    "subscribed": "Подписка активна",
+    "confirmSubscription": "Подтверждение подписки",
+    "confirmWorkoutSubscription": "Вы собираетесь оформить подписку на индивидуальные тренировки",
+    "confirmNutritionSubscription": "Вы собираетесь оформить подписку на индивидуальное питание",
+    "confirmComboSubscription": "Вы собираетесь оформить комбо-подписку",
+    "plan": "План",
+    "duration": "Длительность",
+    "price": "Цена",
+    "paymentSimulation": "Это симуляция оплаты для демонстрационных целей",
+    "cancel": "Отмена",
+    "confirmPayment": "Подтвердить оплату",
+    "subscriptionActivated": "Подписка успешно активирована!",
+    "profileUpdated": "Профиль успешно обновлен!",
+    
+    // Subscription Prompt
+    "subscriptionNeeded": "Требуется подписка",
+    "workoutSubscriptionDesc": "Вам нужна активная подписка для доступа к персонализированным тренировкам",
+    "nutritionSubscriptionDesc": "Вам нужна активная подписка для доступа к персонализированным планам питания",
+    "workoutSubscriptionBenefit": "Получите персонализированный план тренировок под ваши цели и проблемы",
+    "nutritionSubscriptionBenefit": "Получите персонализированный план питания с учетом ваших предпочтений и ограничений",
+    "workoutPriceInfo": "Подписка на тренировки начинается от 499₽ в месяц",
+    "nutritionPriceInfo": "Подписка на питание начинается от 499₽ в месяц",
+    "later": "Может быть позже",
+    "subscribeNow": "Подписаться сейчас",
+    
+    // Navigation
+    "dashboard": "Главная",
+    "training": "Упражнения",
+    "nutrition": "Питание",
+    "profile": "Профиль",
+
+    // Stats
+    "caloriesConsumed": "Потреблено калорий",
+    "caloriesBurned": "Сожжено калорий",
+
+    // Landing Page (Лендинг страница)
+    "personalizedTraining": "Персональные тренировки",
+    "personalizedTrainingDesc": "Индивидуальные программы под ваш уровень и цели",
+    "expertGuidance": "Экспертное руководство",
+    "expertGuidanceDesc": "Профессиональные программы от опытных тренеров", 
+    "progressTracking": "Отслеживание прогресса",
+    "progressTrackingDesc": "Наблюдайте за улучшениями и оставайтесь мотивированными",
+    "transformYourFitness": "Преобразите вашу фитнес-жизнь",
+    "landingSubtitle": "Присоединяйтесь к тысячам пользователей, достигающих своих целей с MarZank",
+    "whyChooseMarZank": "Почему выбирают MarZank?",
+    "getStarted": "Начать",
+    "readyToStart": "Готовы начать ваш фитнес-путь?",
+    "joinThousands": "Присоединяйтесь к тысячам пользователей, меняющих свою жизнь",
+    "startYourJourney": "Начать путь",
+    
+    // Новые ключи для лендинга
+    "aiPoweredTraining": "Тренировки с ИИ",
+    "aiPoweredTrainingDesc": "Умные планы тренировок, которые адаптируются к вашему прогрессу",
+    "arTechnology": "AR-технологии",
+    "arTechnologyDesc": "Интерактивные упражнения с дополненной реальностью для лучшей техники",
+    "communitySupport": "Поддержка сообщества", 
+    "communitySupportDesc": "Общайтесь с другими энтузиастами и делитесь успехами",
+    "seeResults": "Настоящие результаты",
+    "seeResultsDesc": "Отслеживайте трансформацию с детальной аналитикой и фото",
+    "flexibleSchedule": "Гибкий график",
+    "flexibleScheduleDesc": "Тренируйтесь в любое время и в любом месте",
+    
+    // CTA секции
+    "startTransformation": "Начните Преображение Сегодня",
+    "joinNow": "Присоединиться",
+    "freeTrial": "7-дневный бесплатный период",
+    "noCreditCard": "Без кредитной карты",
+    
+    // Отзывы (если нужно)
+    "userTestimonials": "Истории успеха",
+    "testimonial1": "MarZank помог мне сбросить 15кг и обрести уверенность!",
+    "testimonial2": "Персональные тренировки изменили всё!",
+    "testimonial3": "Наконец-то нашел приложение, которое понимает мои цели",
+    
+    "dashboardDesc": "Ваша личная фитнес-панель с отслеживанием прогресса, ежедневными целями и статистикой активности",
+    "trainingDesc": "Исследуйте различные категории упражнений с подробными инструкциями и персонализированными планами тренировок",
+    "nutritionDesc": "Отслеживайте калории, рассчитывайте ежедневные потребности и получайте персонализированные рекомендации по питанию",
+    "profileDesc": "Управляйте личной информацией, настройками и предпочтениями подписки",
+    "discoverOurFeatures": "Откройте Наши Возможности",
+    "featuresDescription": "Исследуйте все мощные инструменты и функции, доступные в приложении MarZank",
+    "tasksForToday": "Задачи на сегодня",
+
+    // Новые ключи
+    "revolutionaryFitness": "Революционная фитнес-платформа",
+    "startJourney": "Начать Путь",
+    "watchDemo": "Смотреть Демо",
+    "fitnessRevolution": "Присоединяйтесь к фитнес-революции с ИИ-тренировками",
+    "innovativeApproach": "Самый инновационный подход к фитнесу с передовыми технологиями",
+  }
+};
+
+// Default language
+let defaultLanguage: "en" | "ru" = "ru";
+
+// Function to get language from local storage or use default
+export const getLanguage = (): "en" | "ru" => {
+  const storedLanguage = localStorage.getItem("marzank-language");
+  return (storedLanguage as "en" | "ru") || defaultLanguage;
+};
+
+// Function to set language in local storage
+export const setDefaultLanguage = (language: "en" | "ru"): void => {
+  defaultLanguage = language;
+  localStorage.setItem("marzank-language", language);
+};
+
+// Translation function - now accepts optional language parameter
+export const t = (key: string, language?: "en" | "ru"): string => {
+  const lang = language || getLanguage();
+  
+  if (translations[lang] && translations[lang][key]) {
+    return translations[lang][key];
+  }
+  
+  // Fallback to English if translation not found
+  if (translations["en"] && translations["en"][key]) {
+    return translations["en"][key];
+  }
+  
+  // Return key as is if no translation found
+  return key;
+};
